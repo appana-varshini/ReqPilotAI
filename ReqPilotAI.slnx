@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ReqPilotAI.API/ReqPilotAI.API.csproj" />
+  <Project Path="ReqPilotAI.Application/ReqPilotAI.Application.csproj" />
+  <Project Path="ReqPilotAI.Domain/ReqPilotAI.Domain.csproj" />
+  <Project Path="ReqPilotAI.Infrastructure/ReqPilotAI.Infrastructure.csproj" />
+</Solution>
