@@ -1,11 +1,15 @@
 using Microsoft.EntityFrameworkCore;
 using ReqPilotAI.Infrastructure.Data;
+using ReqPilotAI.Application.Interfaces;
+using ReqPilotAI.Infrastructure.Services.Authentication;
 
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseSqlServer(
         builder.Configuration.GetConnectionString("DefaultConnection")));
+
+builder.Services.AddScoped<IJwtTokenService, JwtTokenService>();
 
 // Add services to the container.
 
