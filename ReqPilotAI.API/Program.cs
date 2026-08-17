@@ -9,6 +9,8 @@ using ReqPilotAI.Infrastructure.Data;
 using ReqPilotAI.Infrastructure.Services.Authentication;
 using ReqPilotAI.Infrastructure.Services.Projects;
 using ReqPilotAI.Infrastructure.Services.Requirements;
+using ReqPilotAI.Application.Features.AIAnalysis.Interfaces;
+using ReqPilotAI.Infrastructure.Services.AIAnalysis;
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -20,6 +22,7 @@ builder.Services.AddScoped<IJwtTokenService, JwtTokenService>();
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IProjectService, ProjectService>();
 builder.Services.AddScoped<IRequirementService, RequirementService>();
+builder.Services.AddScoped<IAIAnalysisService, AIAnalysisService>();
 
 // Add services to the container.
 
